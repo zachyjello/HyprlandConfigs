@@ -1,0 +1,16 @@
+# Ignore everything in the root directory
+/*
+
+# Un-ignore the specific top-level folders you want to track
+!/hypr/
+!/kitty/
+!/waybar/
+
+# To track a nested folder, you must first un-ignore its parent directory
+!/images/
+
+# Track the readme file in the root directory
+!README.md
+
+# Track the .gitignore file itself
+!.gitignore
